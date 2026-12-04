@@ -12,7 +12,8 @@ const app = express();
 const defaultOrigins = [
   "http://localhost:5173",
   "http://localhost:3000",
-  "https://webscrapper-mernapp.onrender.com"
+  "https://webscrapper-mernapp.onrender.com",
+  "https://webscrapper-mern3.onrender.com"
 ];
 
 const envOrigins = process.env.CLIENT_ORIGIN
